@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">BusinessCard</string>
+    <string name="my_phone_number">+6287886125895</string>
+    <string name="twitter_handle">\@bakaShenncho</string>
+    <string name="my_email">anasrul3@gmail.com</string>
+    <string name="my_name">Anasrul KHotama</string>
+    <string name="my_title">freelance samurai</string>
+    <string name="add_to_contacts_text_button">Add to Contacts</string>
+</resources>
